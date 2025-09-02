@@ -1,0 +1,23 @@
+{
+  "name": "todo-app",
+  "version": "1.0.0",
+  "description": "My first ever application. I was bored so i decided to learn how to build apps",
+  "main": "index.js",
+  "scripts": 
+  {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [],
+  "author": "Blessing Adigun",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": 
+  {
+    "express": "^5.1.0"
+  },
+  "devDependencies": 
+  {
+    "nodemon": "^3.1.10"
+  }
+}

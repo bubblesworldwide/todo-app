@@ -1,0 +1,24 @@
+<!-- public/index.html -->
+<!DOCTYPE html> <!-- Declares the document type as HTML5 -->
+<html lang="en"> <!-- Root element with language set to English -->
+<head>
+  <meta charset="UTF-8"> <!-- Sets character encoding to UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Makes page responsive on mobile -->
+  <title>To-Do App</title> <!-- Title of the page shown in browser tab -->
+  <link rel="stylesheet" href="style.css"> <!-- Link to the CSS file for styling -->
+</head>
+<body>
+  <div class="container"> <!-- Main container to center content -->
+    <h1>My To-Do List</h1> <!-- Heading -->
+
+    <!-- Input for adding new To-Do -->
+    <input type="text" id="new-todo" placeholder="Add a new task"> <!-- User types a task here -->
+    <button id="add-btn">Add</button> <!-- Button to add the task -->
+
+    <!-- List of To-Dos will appear here -->
+    <ul id="todo-list"></ul> <!-- Unordered list where tasks are displayed -->
+  </div>
+
+  <script src="app.js"></script> <!-- Link to frontend JavaScript that handles interactions -->
+</body>
+</html>

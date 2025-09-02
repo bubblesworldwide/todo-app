@@ -1,0 +1,46 @@
+/* public/style.css */
+
+/* Body styling: font, background color, and centering */
+body {
+  font-family: Arial, sans-serif; /* Sets font for the page */
+  background-color: #f0f0f0; /* Light grey background */
+  display: flex; /* Enables flex layout to center container */
+  justify-content: center; /* Horizontally center the container */
+  padding-top: 50px; /* Adds space from top of the page */
+}
+
+/* Container box styling */
+.container {
+  background-color: #fff; /* White background for container */
+  padding: 20px 30px; /* Inner spacing */
+  border-radius: 8px; /* Rounded corners */
+  box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Light shadow around box */
+  width: 400px; /* Fixed width */
+}
+
+/* Input field styling */
+input {
+  width: 70%; /* Input takes 70% of container width */
+  padding: 8px; /* Inner padding */
+  margin-right: 10px; /* Space between input and button */
+}
+
+/* Button styling */
+button {
+  padding: 8px 12px; /* Padding inside the button */
+}
+
+/* Unordered list styling */
+ul {
+  list-style: none; /* Remove default bullets */
+  padding: 0; /* Remove padding */
+  margin-top: 20px; /* Space above the list */
+}
+
+/* Individual To-Do item styling */
+li {
+  display: flex; /* Flex layout for text and button */
+  justify-content: space-between; /* Space between task and delete button */
+  padding: 8px 0; /* Vertical spacing */
+  border-bottom: 1px solid #ddd; /* Light separator line */
+}
